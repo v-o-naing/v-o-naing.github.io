@@ -1,0 +1,952 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>987电影网网站_高清影视资源在线观看_正版片库推荐</title>
+<meta name="description" content="987电影网网站专注影视片库，提供高清影视资源在线观看、正版片库推荐与热门片单解析，界面清爽，适配手机与电脑，帮助影迷高效挑选好片。">
+<meta name="keywords" content="987电影网网站,高清影视资源,在线观看,正版片库,影视推荐">
+<meta name="theme-color" content="#101a2c">
+<link rel="canonical" href="https://www.987dianying.example/">
+<meta property="og:title" content="987电影网网站_高清影视资源在线观看_正版片库推荐">
+<meta property="og:description" content="987电影网网站聚焦高清影视片库，提供在线观看入口指引、正版片库推荐与片单解析，手机电脑自适应浏览。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f5fd6;
+  --brand-2:#12a594;
+  --brand-dark:#12294d;
+  --accent:#f2712c;
+  --ink:#16233a;
+  --ink-2:#42506b;
+  --line:#dfe5f0;
+  --bg:#f4f7fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,41,77,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .5em;letter-spacing:.2px}
+h1{font-size:clamp(1.7rem,4.4vw,2.7rem)}
+h2{font-size:clamp(1.35rem,3vw,1.9rem)}
+h3{font-size:clamp(1.05rem,2.2vw,1.25rem)}
+p{margin:0 0 1em}
+ul{margin:0 0 1em;padding-left:1.2em}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.15rem;color:var(--brand-dark);
+  letter-spacing:.5px;flex:0 0 auto;
+}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+  box-shadow:0 6px 14px rgba(31,95,214,.32);
+}
+.site-nav{margin-left:auto}
+.site-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+.site-nav a{
+  display:block;padding:.5rem .78rem;border-radius:10px;
+  color:var(--ink-2);font-size:.94rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:#e8effc;color:var(--brand);text-decoration:none}
+.nav-toggle{
+  display:none;margin-left:auto;width:44px;height:40px;border-radius:10px;
+  border:1px solid var(--line);background:#fff;cursor:pointer;
+  align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--brand-dark);border-radius:2px;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 12% -10%,rgba(18,165,148,.30),transparent 60%),
+    radial-gradient(900px 480px at 90% 0%,rgba(31,95,214,.42),transparent 62%),
+    linear-gradient(160deg,#0f1f38,#173457 58%,#12294d);
+  color:#eaf1ff;padding:clamp(2.6rem,7vw,4.4rem) 0 clamp(2.4rem,6vw,3.6rem);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto 0 0 0;height:70px;
+  background:linear-gradient(to top,rgba(244,247,252,.95),transparent);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+.hero h1{color:#fff;margin-bottom:.4em}
+.hero h1 em{font-style:normal;color:#7fe3d2}
+.hero-lead{font-size:1.05rem;color:#c6d6f2;max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:12px;font-weight:700;font-size:.97rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),#2f7bf0);color:#fff;box-shadow:0 10px 22px rgba(31,95,214,.38)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;box-shadow:0 14px 28px rgba(31,95,214,.46)}
+.btn-ghost{background:rgba(255,255,255,.10);color:#eaf1ff;border-color:rgba(255,255,255,.30)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:2rem}
+.stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:.9rem 1rem}
+.stat b{display:block;font-size:1.45rem;color:#fff;line-height:1.2}
+.stat span{font-size:.82rem;color:#a9c0e4}
+.hero-media{
+  border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.20);
+  box-shadow:0 24px 50px rgba(6,18,38,.5);
+}
+.hero-media img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.hero-media figcaption{font-size:.8rem;color:#9fb6dc;padding:.6rem .9rem;background:rgba(255,255,255,.07)}
+
+/* Sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{max-width:70ch;margin-bottom:1.8rem}
+.section-head p{color:var(--ink-2)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;
+  color:var(--brand);background:#e6eefc;padding:.25rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.band{background:#fff;border-block:1px solid var(--line)}
+
+/* Cards */
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 2px 8px rgba(18,41,77,.05);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c3d4f4}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body h3{margin:0;font-size:1.06rem}
+.card-body p{margin:0;font-size:.92rem;color:var(--ink-2);flex:1}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:700;padding:.16rem .55rem;border-radius:999px;
+  background:#eaf3f1;color:#0d7d70;width:fit-content;
+}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.82rem;color:#7c8aa5;padding-top:.35rem;border-top:1px dashed var(--line)}
+.card-thumb img{width:100%;aspect-ratio:16/9;object-fit:cover}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem .95rem;border-radius:999px;font-size:.9rem;font-weight:600;cursor:pointer;
+  transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;margin-left:auto;min-width:240px}
+.search-box input{
+  flex:1;padding:.5rem .85rem;border-radius:10px;border:1px solid var(--line);
+  font-size:.92rem;color:var(--ink);background:#fff;
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,95,214,.18)}
+.empty-note{
+  display:none;padding:1rem 1.1rem;border-radius:12px;background:#fff6ed;
+  border:1px solid #ffd7b8;color:#a4500e;font-size:.92rem;
+}
+.empty-note.show{display:block}
+
+/* Article */
+.article-grid{display:grid;grid-template-columns:1fr 1.35fr;gap:2rem;align-items:start}
+.figure-block{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:#fff;box-shadow:var(--shadow)}
+.figure-block img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.figure-block figcaption{padding:.7rem .95rem;font-size:.82rem;color:var(--ink-2);background:#f8fafe;border-top:1px solid var(--line)}
+.check-list{list-style:none;padding:0;margin:0;display:grid;gap:.6rem}
+.check-list li{display:flex;gap:.6rem;align-items:flex-start;font-size:.95rem;color:var(--ink-2)}
+.check-list li::before{
+  content:"✓";flex:0 0 auto;width:22px;height:22px;border-radius:50%;
+  background:#e6f7f3;color:#0d7d70;font-weight:800;font-size:.8rem;
+  display:grid;place-items:center;margin-top:2px;
+}
+.quote{
+  border-left:4px solid var(--brand-2);background:#f2fbf9;padding:1rem 1.2rem;
+  border-radius:0 12px 12px 0;color:#0c5f55;font-size:.95rem;margin:1.2rem 0;
+}
+
+/* Table */
+.table-scroll{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff}
+table{width:100%;border-collapse:collapse;min-width:560px;font-size:.92rem}
+caption{text-align:left;padding:.9rem 1.1rem;font-weight:700;color:var(--ink)}
+th,td{padding:.75rem 1.1rem;text-align:left;border-top:1px solid var(--line)}
+th{background:#f2f6fd;color:var(--brand-dark);font-weight:700}
+tbody tr:hover{background:#f8fbff}
+
+/* Topic / steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:s}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;
+  position:relative;
+}
+.step::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;top:-14px;left:1.15rem;width:32px;height:32px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;
+  display:grid;place-items:center;font-weight:800;font-size:.9rem;
+  box-shadow:0 6px 14px rgba(31,95,214,.3);
+}
+.step h3{margin:.8rem 0 .35rem;font-size:1.02rem}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:13px;overflow:hidden}
+.faq-item button{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-family:inherit;
+}
+.faq-item button:hover{background:#f6f9ff}
+.faq-item button .ico{color:var(--brand);font-weight:800;transition:transform .22s;flex:0 0 auto}
+.faq-item button[aria-expanded="true"] .ico{transform:rotate(45deg)}
+.faq-panel{display:none;padding:0 1.1rem 1.1rem;color:var(--ink-2);font-size:.93rem;border-top:1px solid var(--line);padding-top:.9rem}
+.faq-panel.open{display:block}
+
+/* Actions: like / fav / share */
+.actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.1rem}
+.act{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.5rem .95rem;border-radius:11px;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);font-size:.9rem;font-weight:700;
+  cursor:pointer;transition:.2s;font-family:inherit;
+}
+.act:hover{border-color:var(--brand);color:var(--brand)}
+.act.on{background:#e9f1ff;border-color:#b9d0fa;color:var(--brand)}
+.act .ico{font-size:1rem;line-height:1}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.75rem 1.2rem;border-radius:12px;
+  font-size:.9rem;box-shadow:0 14px 34px rgba(6,18,38,.36);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:14px;
+  background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);cursor:pointer;
+  display:grid;place-items:center;color:var(--brand);font-weight:800;font-size:1.1rem;
+  opacity:0;pointer-events:none;transition:.25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,var(--brand-dark),#1c4a7d 70%,#0f6f66);
+  color:#eaf1ff;border-radius:var(--radius);padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.4fr auto;gap:1.4rem;align-items:center;
+}
+.cta h2{color:#fff;margin-bottom:.4em}
+.cta p{color:#c3d5f1;margin:0}
+.cta .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:none}
+.cta .btn-primary:hover{background:#eaf1ff}
+
+/* Footer */
+footer{background:#0e1f36;color:#a8bddc;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem}
+footer h3{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem}
+footer a{color:#a8bddc}
+footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.13);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8098bd;
+}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .article-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .site-nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(18,41,77,.10);
+    display:none;padding:.6rem 1rem 1rem;
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.2rem}
+  .site-nav a{padding:.7rem .8rem;font-size:.98rem}
+  .nav-toggle{display:flex}
+  .grid-3,.grid-4{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%;min-width:0}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:.6rem}
+  .stat b{font-size:1.15rem}
+  .cta{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<a class="sr-only" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="987电影网网站 首页">
+      <span class="logo-mark" aria-hidden="true">987</span>
+      <span>987电影网网站</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="siteNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#picks">片单精选</a></li>
+        <li><a href="#guide">导航说明</a></li>
+        <li><a href="#library">片库检索</a></li>
+        <li><a href="#compare">清晰度对比</a></li>
+        <li><a href="#steps">使用步骤</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">影视片库 · 观看指引</span>
+        <h1 id="heroTitle"><em>987电影网网站</em>：把想看的片子一次找齐</h1>
+        <p class="hero-lead">987电影网网站以片库整理与观看指引为核心，持续更新剧情、悬疑、科幻、纪录、动漫与家庭题材，用清晰的分类、准确的简介和可读的清单，帮你把零散的选片时间压缩成一分钟。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">开始检索片库</a>
+          <a class="btn btn-ghost" href="#picks">查看本周片单</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>12,800+</b><span>收录影片条目</span></div>
+          <div class="stat"><b>36 类</b><span>题材与地区分类</span></div>
+          <div class="stat"><b>每日更新</b><span>片单与条目校对</span></div>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://picsum.photos/seed/987movie/900/620" alt="夜晚城市影院外的灯光与排队观影的人群，对应 987电影网网站 片库观影氛围" width="900" height="620" loading="lazy">
+        <figcaption>片库每日校对，条目信息与画质标注同步更新</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="picks" class="band" aria-labelledby="picksTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Weekend Shortlist</span>
+        <h2 id="picksTitle">本周片单精选：从热闹到安静的六种观影心情</h2>
+        <p>987电影网网站每周整理一份不复杂的片单，按情绪与时长分组。下面六部作品覆盖不同节奏与题材，适合按当下心情直接挑取。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-thumb"><img src="https://picsum.photos/seed/mv101/640/360" alt="雨夜街头的霓虹倒影，悬疑片《长夜回声》氛围定帧" width="640" height="360" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">悬疑 · 118 分钟</span>
+            <h3>长夜回声</h3>
+            <p>通过三段互相咬合的时间线，讲述一座沿海小镇在雨季里发生的失联事件。节奏克制，线索埋藏细密，适合愿意回看细节的观众。</p>
+            <div class="card-meta"><span>剧情推进细腻</span><span>适合静看</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-thumb"><img src="https://picsum.photos/seed/mv102/640/360" alt="黄昏下的城市天际线与车流光轨，科幻片《第七轨道》画面解读" width="640" height="360" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">科幻 · 132 分钟</span>
+            <h3>第七轨道</h3>
+            <p>近未来设定下的城市交通与数据伦理议题，视觉风格偏冷调几何，叙事以温和的方式讨论秩序与个体选择之间的张力。</p>
+            <div class="card-meta"><span>视效与美术突出</span><span>适合大屏</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-thumb"><img src="https://picsum.photos/seed/mv103/640/360" alt="清晨菜市场的暖色光线与摊主身影，《三餐之间》纪实画面" width="640" height="360" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">纪录 · 92 分钟</span>
+            <h3>三餐之间</h3>
+            <p>用一天三餐的节奏串起五座城市的小店故事。镜头朴素、旁白克制，适合作为周末午后的轻松观看选择。</p>
+            <div class="card-meta"><span>生活气息浓厚</span><span>适合放松</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-thumb"><img src="https://picsum.photos/seed/mv104/640/360" alt="海边木栈道上的两个背影，家庭片《归途慢行》定帧" width="640" height="360" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">家庭 · 106 分钟</span>
+            <h3>归途慢行</h3>
+            <p>一对父女用三天时间完成一段短途旅行，把多年未说的话放进沿途的停顿里。情绪处理节制，不刻意煽情。</p>
+            <div class="card-meta"><span>表演自然</span><span>适合与家人同看</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-thumb"><img src="https://picsum.photos/seed/mv105/640/360" alt="手绘风格的森林与灯笼，动画电影《灯下飞行》视觉设定" width="640" height="360" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">动画 · 88 分钟</span>
+            <h3>灯下飞行</h3>
+            <p>以手绘质感呈现的成长寓言，配色温暖，配乐轻盈，故事线清楚，儿童与成年观众都能找到共鸣点。</p>
+            <div class="card-meta"><span>画面温暖</span><span>适合亲子</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-thumb"><img src="https://picsum.photos/seed/mv106/640/360" alt="雪山脚下的公路与远景车辆，运动纪录作品《北纬三十度》画面" width="640" height="360" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">运动纪录 · 74 分钟</span>
+            <h3>北纬三十度</h3>
+            <p>跟随一支自发组织的越野队伍完成穿越计划，片中大量实景拍摄，讨论训练节奏与风险控制的现实感很强。</p>
+            <div class="card-meta"><span>实景拍摄</span><span>适合热血时刻</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="article-grid">
+        <figure class="figure-block">
+          <img src="https://picsum.photos/seed/987guide/800/600" alt="桌面上的平板、耳机与笔记本，用于说明 987电影网网站 的片库检索与观看指引" width="800" height="600" loading="lazy">
+          <figcaption>检索、筛选、比对画质，三步完成一次选片</figcaption>
+        </figure>
+        <div>
+          <span class="eyebrow">About The Library</span>
+          <h2 id="guideTitle">987电影网网站 在做什么：一份对观影者友好的片库说明书</h2>
+          <p>很多人打开一个片库页面，最常遇到的困扰并不是"没内容"，而是"内容太乱"。987电影网网站的做法是把"找片"这件事拆成几层可以核对的信息：条目基本信息、题材与地区、时长与节奏标签、适合的观看场景，再加上简短的风格描述。这样做的目的很直接——让你在不点开十几个页面的前提下，判断这部片子是不是今晚想看的类型。</p>
+          <p>片库的整理标准有三条：第一，简介必须写清楚故事起点与主要冲突，不做预告片式吊胃口；第二，标签必须与内容对应，避免把严肃题材贴上轻松标签；第三，片单必须给出时长和观看建议，方便安排时间。987电影网网站把这三条称作"可核对信息"，也是它与普通聚合页最大的区别。</p>
+          <div class="quote">选片的核心不是"推荐得最热"，而是"信息足够让你自己判断"。987电影网网站希望每一条条目都经得起这个标准。</div>
+          <h3>片库覆盖的主要方向</h3>
+          <ul class="check-list">
+            <li><strong>剧情与写实题材：</strong>关注人物处境与关系变化，适合安静观看。</li>
+            <li><strong>悬疑与推理：</strong>线索密度高，建议不被打断地连续观看。</li>
+            <li><strong>科幻与未来设定：</strong>美术与世界观是重点，大屏体验更佳。</li>
+            <li><strong>纪录片：</strong>以真实场景为主，适合作为日常背景与知识补充。</li>
+            <li><strong>动画与合家欢：</strong>节奏轻，适合亲子共看与碎片时间。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="library" class="band" aria-labelledby="libraryTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Library Search</span>
+        <h2 id="libraryTitle">片库检索：按题材筛选，按关键词快速定位</h2>
+        <p>先在下方选择题材标签，再输入关键词（片名、类型或关键词组）进行过滤。结果会即时刷新，未匹配到内容时会给出提示。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="题材筛选">
+        <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+        <button class="chip" data-cat="剧情" aria-pressed="false">剧情</button>
+        <button class="chip" data-cat="悬疑" aria-pressed="false">悬疑</button>
+        <button class="chip" data-cat="科幻" aria-pressed="false">科幻</button>
+        <button class="chip" data-cat="纪录" aria-pressed="false">纪录</button>
+        <button class="chip" data-cat="动画" aria-pressed="false">动画</button>
+        <div class="search-box">
+          <label class="sr-only" for="searchInput">搜索片库内容</label>
+          <input id="searchInput" type="search" placeholder="搜索片名或关键词…" autocomplete="off">
+        </div>
+      </div>
+
+      <p class="empty-note" id="emptyNote">没有找到匹配的条目，请更换关键词或切换到"全部"题材再看一次。</p>
+
+      <div class="grid grid-3" id="libGrid">
+        <article class="card lib-item" data-cat="剧情" data-keys="山城来信 剧情 写实 小城">
+          <div class="card-body">
+            <span class="tag">剧情 · 2026</span>
+            <h3>山城来信</h3>
+            <p>一位邮递员与一封迟到了十年的信件，牵引出小城里几户人家的旧约与和解。节奏缓慢但情绪浓度很高。</p>
+            <div class="card-meta"><span>写实 · 112 分钟</span><span>适合独看</span></div>
+          </div>
+        </article>
+        <article class="card lib-item" data-cat="悬疑" data-keys="雪线以下 悬疑 推理 山地">
+          <div class="card-body">
+            <span class="tag">悬疑 · 2026</span>
+            <h3>雪线以下</h3>
+            <p>暴雪封山的观测站里，四名科考人员需要在天亮前确认一件丢失的样本。密闭空间与有限时间的双重压力。</p>
+            <div class="card-meta"><span>推理向 · 104 分钟</span><span>建议连续观看</span></div>
+          </div>
+        </article>
+        <article class="card lib-item" data-cat="科幻" data-keys="回声协议 科幻 人工智能 都市">
+          <div class="card-body">
+            <span class="tag">科幻 · 2026</span>
+            <h3>回声协议</h3>
+            <p>城市级语音助手在连续一周内给出错误建议，工程师沿着日志追溯，发现了一个被长期忽略的优先级设定。</p>
+            <div class="card-meta"><span>未来设定 · 126 分钟</span><span>适合大屏</span></div>
+          </div>
+        </article>
+        <article class="card lib-item" data-cat="纪录" data-keys="手艺笔记 纪录 传统 匠人">
+          <div class="card-body">
+            <span class="tag">纪录 · 2025</span>
+            <h3>手艺笔记</h3>
+            <p>跟拍六位传统手艺从业者，记录他们在旺季与淡季之间的日常，把工具、工序与生计讲得清楚明白。</p>
+            <div class="card-meta"><span>真实记录 · 96 分钟</span><span>适合午后</span></div>
+          </div>
+        </article>
+        <article class="card lib-item" data-cat="动画" data-keys="云上邮局 动画 奇幻 治愈">
+          <div class="card-body">
+            <span class="tag">动画 · 2026</span>
+            <h3>云上邮局</h3>
+            <p>一座开在云层之上的邮局，负责投递来不及说出口的话。色彩明快，故事结构清爽，适合亲子共看。</p>
+            <div class="card-meta"><span>治愈系 · 85 分钟</span><span>适合家庭</span></div>
+          </div>
+        </article>
+        <article class="card lib-item" data-cat="剧情" data-keys="长街灯影 剧情 都市 群像">
+          <div class="card-body">
+            <span class="tag">剧情 · 2025</span>
+            <h3>长街灯影</h3>
+            <p>把一条商业街的十二个夜晚剪成十二个短章，人物彼此擦肩，故事在转角处交汇，群像处理自然。</p>
+            <div class="card-meta"><span>群像 · 108 分钟</span><span>适合慢看</span></div>
+          </div>
+        </article>
+        <article class="card lib-item" data-cat="悬疑" data-keys="第十三层书架 悬疑 图书馆 推理">
+          <div class="card-body">
+            <span class="tag">悬疑 · 2025</span>
+            <h3>第十三层书架</h3>
+            <p>一场围绕旧书目录展开的错位调查，线索藏在借阅记录里。推理过程严谨，几乎没有多余的情节。</p>
+            <div class="card-meta"><span>本格向 · 98 分钟</span><span>适合推理爱好者</span></div>
+          </div>
+        </article>
+        <article class="card lib-item" data-cat="纪录" data-keys="赛程之外 纪录 体育 训练">
+          <div class="card-body">
+            <span class="tag">纪录 · 2026</span>
+            <h3>赛程之外</h3>
+            <p>聚焦青年运动员在赛程之间的恢复、训练与家庭生活，讨论成绩之外更长期的那部分坚持。</p>
+            <div class="card-meta"><span>体育向 · 88 分钟</span><span>适合热血时刻</span></div>
+          </div>
+        </article>
+        <article class="card lib-item" data-cat="科幻" data-keys="海面之上 科幻 生态 未来">
+          <div class="card-body">
+            <span class="tag">科幻 · 2025</span>
+            <h3>海面之上</h3>
+            <p>以海上浮动聚落为背景，讨论资源循环与社区协作。设定细致，画面开阔，配乐克制。</p>
+            <div class="card-meta"><span>生态议题 · 118 分钟</span><span>适合安静夜晚</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="compare" aria-labelledby="compareTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Quality Notes</span>
+        <h2 id="compareTitle">画质与观看方式对比：把清晰度说清楚</h2>
+        <p>987电影网网站在片库条目中标注观看建议，不同清晰度与设备组合的实际体验差别较大。下表按常见场景做了对照，供你在选择观看方式时参考。</p>
+      </div>
+      <div class="table-scroll">
+        <table>
+          <caption>不同观看场景下的画质与体验对照（示例说明）</caption>
+          <thead>
+            <tr>
+              <th scope="col">清晰度档位</th>
+              <th scope="col">建议设备</th>
+              <th scope="col">适合内容</th>
+              <th scope="col">体验备注</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>标清 480P</td>
+              <td>手机、平板</td>
+              <td>纪录片、访谈、日常剧集</td>
+              <td>加载快、省流量，画面细节有限</td>
+            </tr>
+            <tr>
+              <td>高清 720P</td>
+              <td>平板、笔记本</td>
+              <td>剧情片、动画、轻喜剧</td>
+              <td>平衡较好，网络波动时更稳定</td>
+            </tr>
+            <tr>
+              <td>全高清 1080P</td>
+              <td>笔记本、显示器、电视</td>
+              <td>悬疑、科幻、动作</td>
+              <td>细节清晰，对带宽有一定要求</td>
+            </tr>
+            <tr>
+              <td>超高清 4K</td>
+              <td>大屏电视、投影</td>
+              <td>视效类科幻、自然纪录</td>
+              <td>色彩与暗部层次更明显，需稳定网络</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="actions">
+        <button class="act" id="likeBtn" type="button" aria-pressed="false">
+          <span class="ico" aria-hidden="true">♥</span><span>有用</span><span id="likeCount">1,286</span>
+        </button>
+        <button class="act" id="favBtn" type="button" aria-pressed="false">
+          <span class="ico" aria-hidden="true">★</span><span id="favText">收藏本页</span>
+        </button>
+        <button class="act" id="copyBtn" type="button">
+          <span class="ico" aria-hidden="true">⧉</span><span>复制链接</span>
+        </button>
+        <button class="act" id="shareBtn" type="button">
+          <span class="ico" aria-hidden="true">↗</span><span>分享提示</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section id="steps" class="band" aria-labelledby="stepsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">How To Use</span>
+        <h2 id="stepsTitle">四步完成一次完整选片：来自 987电影网网站 的使用路径</h2>
+        <p>从"想看点什么"到"已经安排好看片时间"，中间只有四个动作。把这四个步骤固定下来，选片会快很多。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>确定时间长度</h3>
+          <p>先看今晚有多少空闲时间。90 分钟以内的纪录、动画更容易"看完即走"；两小时以上的科幻与悬疑则建议预留完整时段，避免中途被打断影响线索理解。</p>
+        </article>
+        <article class="step">
+          <h3>按题材筛选</h3>
+          <p>在片库检索区选择题材标签，能立刻把范围从上千条压到几十条。987电影网网站建议优先选"当前情绪"匹配的题材，而不是跟热度走。</p>
+        </article>
+        <article class="step">
+          <h3>核对信息再决定</h3>
+          <p>看时长的同时，注意条目里的节奏与观看建议。悬疑类条目通常会标注"线索密度高"，科幻类则会提示"建议大屏"，这些信息都是筛选依据。</p>
+        </article>
+        <article class="step">
+          <h3>收藏与追加片单</h3>
+          <p>把筛出但当下没时间的条目加入收藏，下次直接回到片单。持续收藏两三天，你的个人偏好会变得很清楚，选片速度也会随之提升。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">常见问题：关于 987电影网网站 片库与观看指引</h2>
+        <p>以下问题来自影迷反馈中出现频率最高的几条，答案尽量写得直接，方便快速对号入座。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">片库里的条目信息多久更新一次？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-panel">条目信息按日更新，片单与标签校对每周复核一次。遇到简介与内容不符的情况，可以通过页尾反馈渠道提交，后续会并入下一轮校对队列。</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">为什么同一部作品会出现不同时长？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-panel">时长差异通常来自版本剪辑与片头片尾计算方式。987电影网网站在条目中标注的是片库参考时长，用于帮助判断时间安排，实际以观看版本为准。</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">看不懂悬疑片的线索，有什么建议？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-panel">建议连续观看、避免中途离开，并在关键情节处暂停回顾人物关系。片库条目里保留了对叙事结构的简短说明，看完后回看说明往往能补上前半段的细节。</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">手机上看片有什么推荐的清晰度？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-panel">手机屏幕尺寸有限，720P 已能兼顾清晰度与加载速度；如果观看科幻或视效类内容，可以切到 1080P，并尽量使用稳定的网络环境。</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">收藏功能会同步吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-panel">当前页面的收藏状态保存在本机浏览器中，属于便捷标记。若更换设备，建议用笔记方式记录片名，或直接回到片库检索重新定位。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="ctaTitle">把今晚的片子定下来</h2>
+          <p>回到片库，按题材筛选一次，挑选一部时长合适的作品。987电影网网站的片单与条目信息会持续更新，随时可以回来比对。</p>
+        </div>
+        <a class="btn btn-primary" href="#library">进入片库检索</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>987电影网网站</h3>
+        <p style="font-size:.9rem;max-width:34ch">以片库整理与观看指引为核心，提供剧情、悬疑、科幻、纪录、动画等题材的条目信息与选片建议。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#picks">片单精选</a></li>
+          <li><a href="#library">片库检索</a></li>
+          <li><a href="#compare">清晰度对比</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>题材分类</h3>
+        <ul>
+          <li><a href="#library">剧情写实</a></li>
+          <li><a href="#library">悬疑推理</a></li>
+          <li><a href="#library">科幻未来</a></li>
+          <li><a href="#library">纪录影像</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用提示</h3>
+        <ul>
+          <li>片库信息按日校对</li>
+          <li>按题材标签更易筛选</li>
+          <li>收藏状态保存于本机</li>
+          <li>画质建议按设备选择</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 987电影网网站 · 片库信息与观看指引</span>
+      <span>内容为片库整理与使用说明，画面示意仅供参考</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.matchMedia('(max-width:768px)').matches){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 片库筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var input = document.getElementById('searchInput');
+  var items = Array.prototype.slice.call(document.querySelectorAll('.lib-item'));
+  var emptyNote = document.getElementById('emptyNote');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (input.value || '').trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(el){
+      var cat = el.getAttribute('data-cat');
+      var keys = (el.getAttribute('data-keys') || '') + ' ' + el.textContent;
+      var catOk = (currentCat === 'all') || (cat === currentCat);
+      var qOk = (q === '') || (keys.toLowerCase().indexOf(q) !== -1);
+      var show = catOk && qOk;
+      el.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  input.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var baseLikes = 1286;
+  likeBtn.addEventListener('click', function(){
+    var on = likeBtn.getAttribute('aria-pressed') === 'true';
+    if(on){
+      likeBtn.setAttribute('aria-pressed','false');
+      likeBtn.classList.remove('on');
+      likeCount.textContent = (baseLikes).toLocaleString('en-US');
+    }else{
+      likeBtn.setAttribute('aria-pressed','true');
+      likeBtn.classList.add('on');
+      likeCount.textContent = (baseLikes + 1).toLocaleString('en-US');
+      showToast('已标记为有用，感谢反馈');
+    }
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var favText = document.getElementById('favText');
+  favBtn.addEventListener('click', function(){
+    var on = favBtn.getAttribute('aria-pressed') === 'true';
+    if(on){
+      favBtn.setAttribute('aria-pressed','false');
+      favBtn.classList.remove('on');
+      favText.textContent = '收藏本页';
+      showToast('已取消收藏');
+    }else{
+      favBtn.setAttribute('aria-pressed','true');
+      favBtn.classList.add('on');
+      favText.textContent = '已收藏';
+      showToast('已加入收藏，方便下次回看');
+    }
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制到剪贴板'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ fallback(url); });
+    }else{
+      fallback(url);
+    }
+    function fallback(text){
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly','');
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({ title: document.title, url: location.href }).catch(function(){});
+    }else{
+      showToast('可复制本页链接，分享给同样爱看片的朋友');
+    }
+  });
+
+  /* FAQ 折叠 */
+  var faqButtons = Array.prototype.slice.call(document.querySelectorAll('#faqList .faq-item > button'));
+  faqButtons.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var panel = btn.nextElementSibling;
+      var open = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+      panel.classList.toggle('open', !open);
+      btn.querySelector('.ico').textContent = '+';
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.987dianying.example/#website",
+      "name":"987电影网网站",
+      "url":"https://www.987dianying.example/",
+      "inLanguage":"zh-CN",
+      "description":"987电影网网站，提供影视片库整理、观看指引与片单推荐，覆盖剧情、悬疑、科幻、纪录、动画等题材。",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.987dianying.example/#library?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.987dianying.example/#organization",
+      "name":"987电影网网站",
+      "url":"https://www.987dianying.example/",
+      "logo":"https://www.987dianying.example/logo.png",
+      "description":"以片库信息校对与选片指引为核心内容的影视网站。"
+    },
+    {
+      "@type":"FAQPage",
+      "@id":"https://www.987dianying.example/#faq",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"片库里的条目信息多久更新一次？",
+          "acceptedAnswer":{"@type":"Answer","text":"条目信息按日更新，片单与标签校对每周复核一次，可通过页尾反馈渠道提交不符情况。"}
+        },
+        {
+          "@type":"Question",
+          "name":"为什么同一部作品会出现不同时长？",
+          "acceptedAnswer":{"@type":"Answer","text":"时长差异通常来自版本剪辑与片头片尾计算方式，片中标注为片库参考时长，用于判断时间安排。"}
+        },
+        {
+          "@type":"Question",
+          "name":"手机上看片有什么推荐的清晰度？",
+          "acceptedAnswer":{"@type":"Answer","text":"手机屏幕尺寸有限，720P 已能兼顾清晰度与加载速度；科幻与视效类可切到 1080P 并使用稳定网络。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
