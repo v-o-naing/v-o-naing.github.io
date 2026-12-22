@@ -1,0 +1,710 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国语_国语配音工作室_国语语言文化中心</title>
+<meta name="description" content="国语官网：提供国语配音、国语普通话培训、国语朗诵与语言文化服务，专业团队与课程体系，助力清晰表达与文化传承。">
+<meta name="keywords" content="国语,国语配音,国语培训,普通话,朗诵,语言文化">
+<meta name="author" content="国语语言文化中心">
+<meta property="og:title" content="国语_国语配音工作室_国语语言文化中心">
+<meta property="og:description" content="国语配音、国语培训、国语朗诵等语言文化服务，让表达更清晰、更有温度。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --ink:#17212e;
+  --ink-soft:#465367;
+  --teal:#0d8b82;
+  --teal-deep:#0a6a63;
+  --amber:#d98a1f;
+  --paper:#f5f9f8;
+  --white:#ffffff;
+  --line:#d6e4e2;
+  --shadow:0 10px 30px rgba(18,52,50,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--white);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--teal-deep);text-decoration:none}
+a:hover,a:focus{color:var(--amber);text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{
+  outline:3px solid rgba(13,139,130,.35);outline-offset:2px;border-radius:6px
+}
+button{font:inherit;cursor:pointer}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.02em}
+h1{font-size:clamp(1.7rem,3.6vw,2.8rem)}
+h2{font-size:clamp(1.35rem,2.4vw,2rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.3rem)}
+p{margin:0 0 1em}
+ul{margin:0;padding-left:1.2em}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:1em;top:1em}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.35rem;letter-spacing:.12em;color:var(--teal-deep);
+  display:flex;align-items:center;gap:.5rem
+}
+.logo span.dot{width:.62rem;height:.62rem;border-radius:50%;background:var(--amber);display:inline-block}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.4rem;list-style:none;padding:0;margin:0}
+nav.main a{
+  display:block;padding:.45rem .75rem;border-radius:999px;color:var(--ink-soft);
+  font-weight:600;font-size:.95rem;transition:.2s
+}
+nav.main a:hover,nav.main a[aria-current="true"]{background:rgba(13,139,130,.1);color:var(--teal-deep);text-decoration:none}
+.burger{
+  display:none;margin-left:auto;background:var(--teal);color:#fff;border:0;
+  border-radius:10px;padding:.5rem .8rem;font-weight:700
+}
+@media (max-width:820px){
+  .burger{display:block}
+  nav.main{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none}
+  nav.main.open{display:block;box-shadow:0 18px 30px rgba(0,0,0,.08)}
+  nav.main ul{flex-direction:column;padding:.6rem 5vw 1rem}
+  nav.main a{padding:.7rem .8rem;border-radius:10px}
+}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1200px 500px at 85% -10%,rgba(13,139,130,.18),transparent 60%),
+    linear-gradient(180deg,#f2faf9 0%,#ffffff 100%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,4vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+@media (max-width:880px){.hero-grid{grid-template-columns:1fr}}
+.eyebrow{
+  display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:.16em;
+  color:var(--teal-deep);background:rgba(13,139,130,.12);padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem
+}
+.hero p.lead{color:var(--ink-soft);font-size:1.05rem;max-width:46ch}
+.cta-row{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-block;border:0;border-radius:999px;padding:.75rem 1.6rem;font-weight:700;
+  background:var(--teal);color:#fff;transition:transform .18s,background .18s,box-shadow .18s
+}
+.btn:hover,.btn:focus{background:var(--teal-deep);text-decoration:none;color:#fff;transform:translateY(-2px);box-shadow:0 8px 18px rgba(10,106,99,.28)}
+.btn.ghost{background:#fff;color:var(--teal-deep);border:1.5px solid var(--line)}
+.btn.ghost:hover{background:#eff9f8;color:var(--teal-deep)}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);position:relative}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.badge-float{
+  position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.94);
+  border-radius:12px;padding:.55rem .9rem;font-size:.85rem;font-weight:700;color:var(--teal-deep);
+  box-shadow:0 6px 16px rgba(0,0,0,.12)
+}
+.stat-row{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;margin-top:2.2rem}
+@media (max-width:640px){.stat-row{grid-template-columns:repeat(2,1fr)}}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem}
+.stat b{display:block;font-size:1.5rem;color:var(--teal-deep)}
+.stat span{font-size:.86rem;color:var(--ink-soft)}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.sec-head{max-width:60ch;margin-bottom:1.8rem}
+.sec-head p{color:var(--ink-soft)}
+.alt{background:var(--paper)}
+
+/* cards */
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+@media (max-width:960px){.g3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.g3,.g2{grid-template-columns:1fr}}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.25rem;
+  transition:transform .2s,box-shadow .2s,border-color .2s
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:rgba(13,139,130,.4)}
+.card h3{margin-bottom:.4rem}
+.card p{margin:.3rem 0 0;color:var(--ink-soft);font-size:.95rem}
+.icon{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  background:rgba(217,138,31,.14);color:var(--amber);font-weight:800;margin-bottom:.7rem
+}
+.tag{
+  display:inline-block;font-size:.78rem;font-weight:700;color:var(--teal-deep);
+  background:rgba(13,139,130,.12);border-radius:999px;padding:.1rem .65rem;margin-right:.35rem
+}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem .95rem;
+  font-size:.9rem;font-weight:600;color:var(--ink-soft);transition:.18s
+}
+.chip:hover{border-color:var(--teal);color:var(--teal-deep)}
+.chip.active{background:var(--teal);color:#fff;border-color:var(--teal)}
+.search-box{margin-left:auto;display:flex;gap:.4rem}
+@media (max-width:640px){.search-box{margin-left:0;width:100%}}
+.search-box input{
+  flex:1;min-width:0;border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-size:.92rem;background:#fff
+}
+.search-box button{border:0;border-radius:999px;padding:.5rem 1.1rem;background:var(--teal-deep);color:#fff;font-weight:700}
+.no-result{color:var(--ink-soft);font-size:.95rem;padding:.6rem 0}
+
+/* like/fav */
+.actions{display:flex;gap:.5rem;margin-top:.9rem;align-items:center;flex-wrap:wrap}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .85rem;
+  font-size:.85rem;color:var(--ink-soft);font-weight:600;transition:.18s
+}
+.act:hover{border-color:var(--teal);color:var(--teal-deep)}
+.act[aria-pressed="true"]{background:rgba(13,139,130,.12);color:var(--teal-deep);border-color:var(--teal)}
+.act.liked{background:rgba(217,138,31,.16);color:#8a5209;border-color:var(--amber)}
+
+/* accordion */
+.faq{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:last-child{border-bottom:0}
+.faq summary{
+  cursor:pointer;padding:1rem 1.15rem;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:1rem
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--teal);font-weight:800;font-size:1.2rem;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq details p{padding:0 1.15rem 1.1rem;margin:0;color:var(--ink-soft);font-size:.95rem}
+
+/* vip */
+.vip{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(1.2rem,4vw,2.6rem);align-items:center}
+@media (max-width:880px){.vip{grid-template-columns:1fr}}
+.vip img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:3/2;object-fit:cover}
+.checklist{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem}
+.checklist li{padding-left:1.7rem;position:relative;color:var(--ink-soft)}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--teal);font-weight:800
+}
+
+/* news */
+.news-item{display:grid;grid-template-columns:170px 1fr;gap:1.1rem;padding:1.1rem 0;border-bottom:1px solid var(--line)}
+.news-item:last-child{border-bottom:0}
+.news-item img{border-radius:12px;aspect-ratio:16/10;object-fit:cover}
+@media (max-width:600px){.news-item{grid-template-columns:1fr}}
+.news-item time{font-size:.82rem;color:var(--teal-deep);font-weight:700}
+.news-item h3{margin:.2rem 0 .35rem}
+.news-item p{color:var(--ink-soft);font-size:.94rem;margin:0}
+
+/* footer */
+footer.site{background:#10202a;color:#c8d7dc;padding:clamp(2rem,4vw,3rem) 0 1.4rem}
+footer.site h3{color:#fff;font-size:1rem;letter-spacing:.08em}
+footer.site a{color:#9fd0ca}
+footer.site a:hover{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1.2fr;gap:1.6rem}
+@media (max-width:880px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.foot-grid{grid-template-columns:1fr}}
+.foot-grid ul{list-style:none;padding:0;display:grid;gap:.4rem;font-size:.92rem}
+.foot-grid p{font-size:.92rem;color:#a9bcc2}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;font-size:.85rem;color:#8fa4ab;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+.copy-btn{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);color:#d6e6e9;border-radius:999px;padding:.3rem .9rem;font-size:.82rem}
+.copy-btn:hover{background:rgba(255,255,255,.16)}
+
+/* floating */
+.top-btn{
+  position:fixed;right:18px;bottom:18px;z-index:60;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--teal);color:#fff;font-size:1.1rem;font-weight:800;
+  box-shadow:0 8px 20px rgba(10,106,99,.35);opacity:0;pointer-events:none;transition:.25s
+}
+.top-btn.show{opacity:1;pointer-events:auto}
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);z-index:80;
+  background:#10202a;color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;transition:.25s;pointer-events:none;max-width:90vw;text-align:center
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <div class="logo"><span class="dot" aria-hidden="true"></span>国语</div>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainnav">菜单</button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌介绍</a></li>
+        <li><a href="#service">国语服务</a></li>
+        <li><a href="#courses">课程与团队</a></li>
+        <li><a href="#news">国语资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">国语 · 语言文化中心</span>
+        <h1>国语：让每一次开口，都被清楚听见</h1>
+        <p class="lead">国语以普通话规范表达为核心，提供国语配音、国语培训、朗诵艺术与语言文化服务。我们相信，清晰准确的国语表达，是专业沟通的起点，也是文化传承的温度。</p>
+        <div class="cta-row">
+          <a class="btn" href="#service">了解国语服务</a>
+          <a class="btn ghost" href="#courses">查看课程与团队</a>
+        </div>
+        <div class="stat-row">
+          <div class="stat"><b>12年</b><span>国语教学与配音积淀</span></div>
+          <div class="stat"><b>3600+</b><span>学员完成国语表达训练</span></div>
+          <div class="stat"><b>480+</b><span>国语配音与朗诵作品</span></div>
+          <div class="stat"><b>98%</b><span>学员课程满意度</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=1200&q=80" alt="国语录音棚中，讲师使用专业麦克风进行国语配音示范" loading="eager">
+        <figcaption class="badge-float">国语录音棚 · 实时听辨指导</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>关于国语：规范表达与声音美学并重</h2>
+        <p>国语不仅是一种语言标准，更是一种职业能力。从播音主持到商务汇报，从儿童启蒙到老年学堂，规范的国语表达让信息传递更准确，让情感交流更有层次。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">声</div>
+          <h3>国语发音规范</h3>
+          <p>围绕声母、韵母、声调与语流音变，建立可复盘的发音自查方法，帮助学员在真实场景中把国语说准、说稳。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">情</div>
+          <h3>国语表达情感</h3>
+          <p>通过停连、重音、语气与节奏训练，让国语诵读与配音呈现画面感和分寸感，避免生硬背诵与腔调失真。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">文</div>
+          <h3>国语文化传承</h3>
+          <p>以经典诗文、地方风物和现当代作品为素材，在国语诵读中理解字词背后的文化脉络与生活气息。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service + filter -->
+  <section id="service">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>国语服务板块：按场景选择你的表达方案</h2>
+        <p>不同场景对国语的要求各不相同。点击标签筛选，或用搜索框查找与你相关的内容，快速定位国语配音、国语培训与国语活动。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="配音">国语配音</button>
+        <button class="chip" data-cat="培训">国语培训</button>
+        <button class="chip" data-cat="朗诵">国语朗诵</button>
+        <button class="chip" data-cat="活动">语言活动</button>
+        <div class="search-box">
+          <label class="sr-only" for="searchInput">搜索国语服务</label>
+          <input id="searchInput" type="search" placeholder="搜索：配音、课程、朗诵……">
+          <button id="searchBtn" type="button">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid g3" id="serviceGrid">
+        <article class="card" data-cat="配音" data-key="国语配音 商业广告 宣传片 旁白">
+          <span class="tag">国语配音</span>
+          <h3>商业广告国语配音</h3>
+          <p>为企业广告、产品演示与品牌宣传片提供国语配音方案，匹配音色试听与多版本比对，交付周期清晰。</p>
+        </article>
+        <article class="card" data-cat="配音" data-key="国语配音 动画 有声书 儿童">
+          <span class="tag">国语配音</span>
+          <h3>动画与有声书国语配音</h3>
+          <p>角色化国语配音强调人物性格与情绪层次，适合动画短片、儿童故事与有声书长音频制作。</p>
+        </article>
+        <article class="card" data-cat="配音" data-key="国语配音 纪录片 专题片 解说">
+          <span class="tag">国语配音</span>
+          <h3>纪录片国语解说</h3>
+          <p>稳重克制的国语解说风格，配合画面节奏处理停顿与重音，让专题内容更具可信度与沉浸感。</p>
+        </article>
+        <article class="card" data-cat="培训" data-key="国语培训 普通话 纠音 发音">
+          <span class="tag">国语培训</span>
+          <h3>国语普通话纠音班</h3>
+          <p>针对平翘舌、前后鼻音与声调偏差进行专项纠正，小班听辨与录音回放，形成个人发音改善清单。</p>
+        </article>
+        <article class="card" data-cat="培训" data-key="国语培训 职场 演讲 主持">
+          <span class="tag">国语培训</span>
+          <h3>职场国语表达训练</h3>
+          <p>覆盖会议发言、项目路演与商务主持，训练国语组织逻辑、语速控制与临场应答能力。</p>
+        </article>
+        <article class="card" data-cat="朗诵" data-key="国语朗诵 诗文 诵读 舞台">
+          <span class="tag">国语朗诵</span>
+          <h3>经典诗文国语朗诵</h3>
+          <p>从作品理解到气息设计，完成一段完整的国语朗诵作品，适合舞台演出、校园活动与个人展示。</p>
+        </article>
+        <article class="card" data-cat="朗诵" data-key="国语朗诵 少年 校园 比赛">
+          <span class="tag">国语朗诵</span>
+          <h3>少年国语诵读营</h3>
+          <p>以游戏化听辨和情景朗读激发兴趣，在轻松氛围里建立少年儿童对国语语音的敏感度。</p>
+        </article>
+        <article class="card" data-cat="活动" data-key="国语活动 沙龙 分享 交流会">
+          <span class="tag">语言活动</span>
+          <h3>国语声音沙龙</h3>
+          <p>每月一期线下国语声音沙龙，围绕配音案例、朗读审美与表达困惑进行分享与现场点评。</p>
+        </article>
+        <article class="card" data-cat="活动" data-key="国语活动 企业 内训 团建">
+          <span class="tag">语言活动</span>
+          <h3>企业国语内训</h3>
+          <p>面向客服、销售与讲师团队定制国语内训，结合行业话术开展场景模拟与录音复盘。</p>
+        </article>
+      </div>
+      <p class="no-result" id="noResult" hidden>没有找到匹配的国语服务，请尝试更换关键词，例如“配音”“纠音”“朗诵”。</p>
+
+      <div class="actions" style="margin-top:1.6rem">
+        <button class="act" id="likeBtn" aria-pressed="false">👍 点赞 <span id="likeCount">128</span></button>
+        <button class="act" id="favBtn" aria-pressed="false">☆ 收藏本页</button>
+        <button class="act" id="shareBtn">分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Courses / team -->
+  <section id="courses" class="alt">
+    <div class="wrap vip">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=1100&q=80" alt="国语培训课堂中，讲师带领学员进行普通话朗读练习" loading="lazy">
+      </figure>
+      <div>
+        <h2>国语课程体系与教研团队</h2>
+        <p>我们的国语课程采用“听辨—模仿—录音—复盘”四步法，每节课都有明确的发音目标与可量化的进步记录。教研团队由播音主持专业教师、配音导演与语言文化研究者组成，既关注语音准确，也关注表达的自然与真诚。</p>
+        <ul class="checklist">
+          <li>入学国语语音测评，生成个人发音问题地图</li>
+          <li>小班制国语训练，人均课堂开口时间充足</li>
+          <li>配音棚实景练习，真实还原工作环境</li>
+          <li>阶段作品输出，形成可展示的国语表达成果</li>
+          <li>课后录音点评，随时回看进步轨迹</li>
+        </ul>
+        <div class="cta-row">
+          <a class="btn" href="#contact">预约国语测评</a>
+          <a class="btn ghost" href="#faq">查看常见问题</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>国语资讯与表达观察</h2>
+        <p>记录国语在配音、教育、文化与日常沟通中的真实变化，分享我们对国语表达方法与声音审美的持续观察。</p>
+      </div>
+      <div>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=600&q=80" alt="录音设备特写，用于国语配音后期制作" loading="lazy">
+          <div>
+            <time datetime="2026-11-26">2026年11月26日</time>
+            <h3>国语配音正在走向“去腔调化”</h3>
+            <p>越来越多品牌希望国语配音听起来像真人对话，而不是高高在上的播报腔。我们在近期的商业项目中，将语速、气口与句尾处理作为重点调整方向，让国语表达更贴近真实生活。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=600&q=80" alt="学生在课堂中朗读国语课文，练习标准普通话发音" loading="lazy">
+          <div>
+            <time datetime="2026-11-12">2026年11月12日</time>
+            <h3>青少年的国语发音，需要“听得见自己”</h3>
+            <p>很多学员并不清楚自己平翘舌混淆得有多明显，直到听见录音回放才意识到问题。我们在国语训练中强化录音自检，让每一次开口都成为一次有效的自我校正。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1516302752625-fcc3c50ae61f?auto=format&fit=crop&w=600&q=80" alt="国语朗诵活动现场，观众聆听舞台诵读表演" loading="lazy">
+          <div>
+            <time datetime="2026-10-30">2026年10月30日</time>
+            <h3>国语诵读活动：在声音里重读经典</h3>
+            <p>本季国语声音沙龙以经典诗文为主题，参与者从字音出发，讨论语气、留白与情绪推进。现场没有炫技式的高音，更多是克制、准确、有呼吸感的国语表达。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>国语常见问题</h2>
+        <p>关于国语培训、国语配音与学习安排，这里整理了最常被问到的几个问题。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>国语零基础可以报名吗？</summary>
+          <p>可以。课程从语音基础开始，入学先做发音测评，再根据个人问题制定训练节奏。零基础学员通常需要更多听辨练习，我们会提供配套的课后录音作业与反馈。</p>
+        </details>
+        <details>
+          <summary>国语培训与普通普通话培训有什么区别？</summary>
+          <p>国语培训除了语音规范，还强调语用场景与表达审美，覆盖配音、朗诵、主持与职场沟通。两者并不冲突，国语培训更关注“说得准”之后的“说得好听、说得得体”。</p>
+        </details>
+        <details>
+          <summary>国语配音项目如何报价与交付？</summary>
+          <p>我们根据文稿字数、音色要求、录音时长与后期复杂度综合报价。标准流程为需求沟通、试音确认、正式录制、后期处理与成品交付，交付周期与修订次数会在合同中明确。</p>
+        </details>
+        <details>
+          <summary>没有时间到线下，能线上学习国语吗？</summary>
+          <p>可以。线上课堂同样进行实时听辨与录音点评，配合课后练习打卡。线下录音棚练习可按需预约，用于配音实景训练与作品录制。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>联系国语：开启你的声音计划</h2>
+        <p>告诉我们你的场景与目标，我们会在一个工作日内给出国语学习或配音制作建议。你也可以直接致电，与课程顾问聊聊你的表达困扰。</p>
+      </div>
+      <div class="grid g3">
+        <div class="card">
+          <h3>国语课程咨询</h3>
+          <p>咨询电话：400-826-1288<br>服务时间：周一至周六 9:00–20:00</p>
+        </div>
+        <div class="card">
+          <h3>国语配音合作</h3>
+          <p>邮箱：voice@guoyu-center.example<br>支持广告、纪录片、动画与有声书配音需求</p>
+        </div>
+        <div class="card">
+          <h3>线下教学中心</h3>
+          <p>地址：北京市海淀区语言文化园区 A 座 3 层<br>地铁 4 号线出口步行约 6 分钟</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>国语</h3>
+        <p>国语语言文化中心，专注普通话规范表达、国语配音与朗诵艺术，让清晰的语言成为连接人与人的桥梁。</p>
+      </div>
+      <div>
+        <h3>国语服务</h3>
+        <ul>
+          <li><a href="#service">商务国语配音</a></li>
+          <li><a href="#service">国语普通话纠音</a></li>
+          <li><a href="#service">经典诗文朗诵</a></li>
+          <li><a href="#service">企业国语内训</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">关于国语</a></li>
+          <li><a href="#courses">课程与团队</a></li>
+          <li><a href="#news">国语资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与分享</h3>
+        <p>400-826-1288<br>voice@guoyu-center.example</p>
+        <button class="copy-btn" id="copyBtn">复制本页链接</button>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 国语语言文化中心 版权所有</span>
+      <span>国语 · 普通话 · 配音 · 朗诵 · 语言文化</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"国语语言文化中心",
+  "alternateName":"国语",
+  "description":"提供国语配音、国语普通话培训、国语朗诵与语言文化服务。",
+  "url":"https://www.guoyu-center.example/",
+  "telephone":"400-826-1288",
+  "email":"voice@guoyu-center.example",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"海淀区语言文化园区A座3层",
+    "addressLocality":"北京市",
+    "addressCountry":"CN"
+  },
+  "sameAs":["https://weibo.com/guoyu","https://www.douyin.com/guoyu"]
+}
+</script>
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* mobile nav */
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('mainnav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.textContent=open?'关闭':'菜单';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && nav.classList.contains('open')){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent='菜单';
+    }
+  });
+
+  /* active nav on scroll */
+  var links=Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections=links.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  function setActive(){
+    var pos=window.scrollY+140;
+    var current=null;
+    sections.forEach(function(s){ if(s.offsetTop<=pos) current=s; });
+    links.forEach(function(a){
+      if(current && a.getAttribute('href')==='#'+current.id){a.setAttribute('aria-current','true');}
+      else{a.removeAttribute('aria-current');}
+    });
+  }
+  window.addEventListener('scroll',setActive,{passive:true});
+  setActive();
+
+  /* filter + search */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#serviceGrid .card'));
+  var noResult=document.getElementById('noResult');
+  var activeCat='all';
+  function applyFilter(){
+    var q=(document.getElementById('searchInput').value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(c){
+      var okCat=(activeCat==='all')||(c.dataset.cat===activeCat);
+      var text=(c.dataset.key+' '+c.textContent).toLowerCase();
+      var okQ=!q||text.indexOf(q)>-1;
+      var show=okCat&&okQ;
+      c.style.display=show?'':'none';
+      if(show) shown++;
+    });
+    noResult.hidden=shown>0;
+  }
+  chips.forEach(function(ch){
+    ch.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      ch.classList.add('active');
+      activeCat=ch.dataset.cat;
+      applyFilter();
+    });
+  });
+  document.getElementById('searchInput').addEventListener('input',applyFilter);
+  document.getElementById('searchBtn').addEventListener('click',function(){
+    applyFilter();
+    var q=document.getElementById('searchInput').value.trim();
+    if(q){ toast('已按“'+q+'”筛出国语相关内容'); }
+    else{ toast('请输入国语相关关键词'); }
+  });
+
+  /* like */
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var liked=false;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    likeBtn.classList.toggle('liked',liked);
+    likeCount.textContent=liked?129:128;
+    toast(liked?'感谢为国语音频内容点赞':'已取消点赞');
+  });
+
+  /* favorite */
+  var favBtn=document.getElementById('favBtn');
+  var faved=false;
+  try{ faved=localStorage.getItem('guoyu_fav')==='1'; }catch(e){}
+  function syncFav(){
+    favBtn.setAttribute('aria-pressed',faved?'true':'false');
+    favBtn.textContent=faved?'★ 已收藏':'☆ 收藏本页';
+  }
+  syncFav();
+  favBtn.addEventListener('click',function(){
+    faved=!faved;
+    try{ localStorage.setItem('guoyu_fav',faved?'1':'0'); }catch(e){}
+    syncFav();
+    toast(faved?'已收藏本页，稍后可继续查看国语课程':'已取消收藏');
+  });
+
+  /* share hint */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:'国语语言文化中心',text:'国语配音、国语培训与朗诵服务',url:location.href}).catch(function(){});
+    }else{
+      toast('请复制地址栏链接，分享给需要国语学习的朋友');
+    }
+  });
+
+  /* copy link */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=location.href;
+    function done(){ toast('页面链接已复制'); }
+    function fail(){ toast('复制失败，请手动复制地址栏链接'); }
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        fallbackCopy(url)?done():fail();
+      });
+    }else{
+      fallbackCopy(url)?done():fail();
+    }
+  });
+  function fallbackCopy(text){
+    try{
+      var ta=document.createElement('textarea');
+      ta.value=text; ta.style.position='fixed'; ta.style.opacity='0';
+      document.body.appendChild(ta); ta.select();
+      var ok=document.execCommand('copy');
+      document.body.removeChild(ta);
+      return ok;
+    }catch(e){ return false; }
+  }
+
+  /* back to top */
+  var topBtn=document.getElementById('topBtn');
+  window.addEventListener('scroll',function(){
+    topBtn.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  topBtn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
